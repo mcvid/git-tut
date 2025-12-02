@@ -1,5 +1,3 @@
-## I am a guy
+## Google developer One Day
 
-# i go to school
-
-_Ugandan _
+- PHD in software engineering \*\*
